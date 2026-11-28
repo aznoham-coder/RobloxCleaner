@@ -5,7 +5,7 @@ Petit outil portable Windows pour nettoyer **tout ce qui concerne Roblox**.
 ## Téléchargement
 
 - [**RobloxCleaner.exe**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest) — EXE unique avec popup
-- [**CLEEN ROBLOX.zip**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest) — archive avec EXE, source et instructions
+- [**RobloxCleaner.zip**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest) — archive avec EXE, source et instructions
 
 ## Utilisation
 
