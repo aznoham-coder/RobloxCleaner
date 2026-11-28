@@ -1,24 +1,24 @@
 # Roblox Cleaner
 
-Petit outil portable pour nettoyer **tout ce qui concerne Roblox** sur un PC Windows.
+Petit outil portable Windows pour nettoyer **tout ce qui concerne Roblox**.
 
 ## Téléchargement
 
-[**Télécharger CLEEN ROBLOX.zip**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest)
-
-Ou depuis le dépôt : [`CLEEN ROBLOX.zip`](CLEEN%20ROBLOX.zip)
-
-## Contenu du ZIP
-
-- `RobloxCleaner.exe` — l'exécutable
-- `RobloxCleaner.cs` — le code source C#
-- `README-RobloxCleaner.txt` — les instructions
+- [**RobloxCleaner.exe**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest) — EXE unique avec popup
+- [**CLEEN ROBLOX.zip**](https://github.com/aznoham-coder/RobloxCleaner/releases/latest) — archive avec EXE, source et instructions
 
 ## Utilisation
 
-1. Télécharge le ZIP.
-2. Extracts-le dans un dossier.
-3. Ferme Roblox.
-4. Lance `RobloxCleaner.exe`.
+1. Lance `RobloxCleaner.exe`.
+2. Tape `OUI` pour le nettoyage standard : cache, logs, crash reports, captures, sessions et TEMP Roblox.
+3. Tape `TOUT SUPPRIMER` pour le nettoyage total : en plus client installé, raccourcis et dossier `SCRIPT ROBLOX`.
+4. Clique sur **Nettoyer** et lis l'aperçu/le résultat dans la fenêtre.
 
-Aucun compte, token ou mot de passe n'est demandé.
+## Sécurité
+
+- hors périmètre utilisateur refusé ;
+- liens/jonctions refusés ;
+- sauvegarde de `SCRIPT ROBLOX` dans Mes documents avant le mode total ;
+- aucun fichier log écrit ;
+- aucun compte, token ou mot de passe demandé ;
+- aucun chemin utilisateur codé en dur.
